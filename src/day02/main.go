@@ -72,5 +72,6 @@ func readInput(filename string) []byte {
 	if err != nil {
 		panic(err)
 	}
+	_ = file.Close()
 	return out
 }
